@@ -1,0 +1,12 @@
+# Text files
+* text=auto eol=lf
+
+# Packet Tracer files
+*.pkt binary
+*.pka binary
+
+# Images
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
